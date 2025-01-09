@@ -1,17 +1,17 @@
-### <Header Number> - <Descriptive Title>
-
 **Objective**  
-<One sentence summarizing the task.>
+Setting up account and completing Docker assignment.
 
 **Estimated Duration**  
-<Number of hours you expect the task to take.>
+2
 
 **Actual Duration**  
-- **Work Time**: <Number of hours worked.>  
-- **Elapsed Time**: <Duration between starting and finishing.>
+- **Work Time**: 2 
 
 **Procedure**  
-<Step-by-step documentation of your actions. Include details on tools, commands, and methods used. Ensure reproducibility.>
+<Step-by-step documentation of actions. Include details on tools, commands, and methods used. Ensure reproducibility.>
+1. Downloaded Docker VSCode extension and Docker
+2. Pulled the Docker image
+3. Made the Docker file to download new packages
 
 **Results**  
 - <Summarize key findings.>  
