@@ -2,20 +2,37 @@
 Setting up account and completing Docker assignment.
 
 **Estimated Duration**  
-2
+2 hours
 
 **Actual Duration**  
-- **Work Time**: 2 
+- **Work Time**: 3 hours.
 
 **Procedure**  
 <Step-by-step documentation of actions. Include details on tools, commands, and methods used. Ensure reproducibility.>
+
 1. Downloaded Docker VSCode extension and Docker
+
 2. Pulled the Docker image
+
 3. Made the Docker file to download new packages
+
+4. In the Dockerfile directory, I ran "docker build -t amcwong/bcb420-custom-image:winter2024 ."
+The Docker file is required to build the image. This image will be used to make a container with the new imports. Named custom-image temporarily for this docker assignment.
+
+5. 
 
 **Results**  
 - <Summarize key findings.>  
 - <Attach or link images, code snippets, or files as necessary.>  
+
+Run after step 4: docker images
+REPOSITORY                    TAG          IMAGE ID       CREATED          SIZE
+amcwong/bcb420-custom-image   winter2024   a20206eb8c22   44 seconds ago   5.11GB
+risserlin/bcb420-base-image   latest       c8fdefabc4d7   10 days ago      5.49GB
+amazonlinux                   2            f59fcf99e7b7   4 months ago     196MB
+amazonlinux                   <none>       7318682d804c   5 months ago     196MB
+
+It is concerning that new image is smaller...
 
 **Cross-References**  
 - <Links to relevant journal entries or resources.>  
