@@ -23,10 +23,9 @@ What Should Be in a Journal Entry:
 
 **Actual Duration**  
 - **Work Time**: <Number of hours worked.>  
-- **Elapsed Time**: <Duration between starting and finishing.>
 
 **Procedure**  
-<Step-by-step documentation of your actions. Include details on tools, commands, and methods used. Ensure reproducibility.>
+<Step-by-step documentation of actions. Include details on tools, commands, and methods used. Ensure reproducibility.>
 
 **Results**  
 - <Summarize key findings.>  
