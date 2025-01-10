@@ -8,7 +8,6 @@ Setting up account and completing Docker assignment.
 - **Work Time**: 3 hours.
 
 **Procedure**  
-<Step-by-step documentation of actions. Include details on tools, commands, and methods used. Ensure reproducibility.>
 
 1. Downloaded Docker VSCode extension and Docker
 
