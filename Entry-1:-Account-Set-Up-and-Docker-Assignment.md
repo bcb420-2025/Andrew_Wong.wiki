@@ -33,11 +33,6 @@ password: changeit
 
 7. In RStudio, I clicked on File > New File > R Notebook.
 Saved the notebook in the mounted projects directory.
-I named it this way:
----
-title: "Basic Analysis"
-output: html_notebook
----
 
 8. Executed code
 
@@ -50,6 +45,8 @@ output: html_notebook
 <img width="570" alt="image" src="https://github.com/user-attachments/assets/74f2361f-7b98-4140-ba7f-a51a4b4359f0" />
 
 
+
+
 Run after step 4: docker images
 REPOSITORY                    TAG          IMAGE ID       CREATED          SIZE
 amcwong/bcb420-custom-image   winter2024   a20206eb8c22   44 seconds ago   5.11GB
@@ -59,6 +56,30 @@ amazonlinux                   <none>       7318682d804c   5 months ago     196MB
 
 It is concerning that new image is smaller...
 
+Run after step 5. RStudio compiles. However, The Docker image amcwong/bcb420-custom-image:winter2024 and the one it is built off of is built for the AMD64 architecture (linux/amd64) likely for Intel and AMD processors and not the apple M1 ones.
+'''
+andrewwong@Andrews-MacBook-Pro-8 homework-assignment-journal-entry % docker run -e PASSWORD=changeit \
+  -v "$(pwd)":/home/rstudio/projects \
+  -p 8787:8787 \
+  amcwong/bcb420-custom-image:winter2024
+
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+[s6-init] making user provided files available at /var/run/s6/etc...exited 0.
+[s6-init] ensuring user provided files have correct perms...exited 0.
+[fix-attrs.d] applying ownership & permissions fixes...
+[fix-attrs.d] done.
+[cont-init.d] executing container initialization scripts...
+[cont-init.d] 01_set_env: executing... 
+skipping /var/run/s6/container_environment/HOME
+skipping /var/run/s6/container_environment/PASSWORD
+skipping /var/run/s6/container_environment/RSTUDIO_VERSION
+[cont-init.d] 01_set_env: exited 0.
+[cont-init.d] 02_userconf: executing... 
+[cont-init.d] 02_userconf: exited 0.
+[cont-init.d] done.
+[services.d] starting services
+[services.d] done.
+'''
 
 
 **Cross-References**  
