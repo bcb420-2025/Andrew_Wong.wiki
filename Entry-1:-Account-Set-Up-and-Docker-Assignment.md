@@ -19,7 +19,13 @@ Setting up account and completing Docker assignment.
 4. In the Dockerfile directory, I ran "docker build -t amcwong/bcb420-custom-image:winter2024 ."
 The Docker file is required to build the image. This image will be used to make a container with the new imports. Named custom-image temporarily for this docker assignment.
 
-5. 
+5. Ran "docker run -e PASSWORD=changeit \
+  -v "$(pwd)":/home/rstudio/projects \
+  -p 8787:8787 \
+  amcwong/bcb420-custom-image:winter2024
+"
+
+6. 
 
 **Results**  
 - <Summarize key findings.>  
@@ -33,6 +39,8 @@ amazonlinux                   2            f59fcf99e7b7   4 months ago     196MB
 amazonlinux                   <none>       7318682d804c   5 months ago     196MB
 
 It is concerning that new image is smaller...
+
+
 
 **Cross-References**  
 - <Links to relevant journal entries or resources.>  
@@ -59,13 +67,19 @@ Document your progress as a new entry in your journal
 # Commands
 
 docker pull risserlin/bcb420-base-image:winter2024
-- Downloads the bcb420-base-image with the winter2024 tag from Docker Hub
+    - Downloads the bcb420-base-image with the winter2024 tag from Docker Hub
 
 docker images
-- lists docker images
+    - lists docker images
 
 docker run -e PASSWORD=default \
   -v "$(pwd)":/home/rstudio/projects \
   -p 8787:8787 \
   risserlin/bcb420-base-image:winter2024
-- Running Docker Container, did not run with default.
+    - Running Docker Container, did not run with default.
+    -e PASSWORD=changeit: Sets the RStudio Server password. Change changeit to a secure password of your choice.
+    -v "$(pwd)":/home/rstudio/projects: Mounts the current directory to /home/rstudio/projects inside the container.
+    -p 8787:8787: Maps port 8787 of your local machine to port 8787 of the container.
+    amcwong/bcb420-custom-image:winter2024: Specifies the image and tag to use.
+
+
