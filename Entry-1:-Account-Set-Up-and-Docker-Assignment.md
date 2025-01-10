@@ -14,7 +14,8 @@ Setting up account and completing Docker assignment.
 
 2. Pulled the Docker image
 
-3. Made the Docker file to download new packages
+3. Made the Docker file to download new packages 
+   - Added R packages: `DESeq2`, `pheatmap`, `enrichplot`.
 
 4. In the Dockerfile directory, I ran 
 ```docker build -t amcwong/bcb420-custom-image:winter2024 .```
@@ -35,7 +36,11 @@ password: changeit
 7. In RStudio, I clicked on File > New File > R Notebook.
 Saved the notebook in the mounted projects directory.
 
-8. Executed code
+8. Wrote code for the results below in [homework-assignment-journal-entry](https://github.com/bcb420-2025/Andrew_Wong/tree/main/homework-assignment-journal-entry)
+
+9. Executed code and saved notebook to [homework-assignment-journal-entry](https://github.com/bcb420-2025/Andrew_Wong/tree/main/homework-assignment-journal-entry).
+
+10. Pushed notebook to GitHub.
 
 **Results**  
 - <Summarize key findings.>  
