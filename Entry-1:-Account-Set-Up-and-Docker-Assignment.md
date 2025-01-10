@@ -48,12 +48,16 @@ Saved the notebook in the mounted projects directory.
 
 
 
-Run after step 4: docker images
+Run after step 4: 
+```
+docker images
+
 REPOSITORY                    TAG          IMAGE ID       CREATED          SIZE
 amcwong/bcb420-custom-image   winter2024   a20206eb8c22   44 seconds ago   5.11GB
 risserlin/bcb420-base-image   latest       c8fdefabc4d7   10 days ago      5.49GB
 amazonlinux                   2            f59fcf99e7b7   4 months ago     196MB
 amazonlinux                   <none>       7318682d804c   5 months ago     196MB
+```
 
 It is concerning that new image is smaller...
 
