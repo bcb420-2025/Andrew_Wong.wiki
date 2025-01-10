@@ -19,11 +19,13 @@ Setting up account and completing Docker assignment.
 4. In the Dockerfile directory, I ran "docker build -t amcwong/bcb420-custom-image:winter2024 ."
 The Docker file is required to build the image. This image will be used to make a container with the new imports. Named custom-image temporarily for this docker assignment.
 
-5. Ran "docker run -e PASSWORD=changeit \
+5. Ran 
+```
+docker run -e PASSWORD=changeit \
   -v "$(pwd)":/home/rstudio/projects \
   -p 8787:8787 \
   amcwong/bcb420-custom-image:winter2024
-"
+```
 
 6. 
 
