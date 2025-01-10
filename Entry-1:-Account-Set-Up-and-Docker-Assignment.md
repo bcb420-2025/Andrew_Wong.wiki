@@ -19,7 +19,7 @@ Setting up account and completing Docker assignment.
 4. In the Dockerfile directory, I ran "docker build -t amcwong/bcb420-custom-image:winter2024 ."
 The Docker file is required to build the image. This image will be used to make a container with the new imports. Named custom-image temporarily for this docker assignment.
 
-5. Ran 
+5. Ran this command to open the container R Studio instance on port 8787.
 ```
 docker run -e PASSWORD=changeit \
   -v "$(pwd)":/home/rstudio/projects \
@@ -27,11 +27,28 @@ docker run -e PASSWORD=changeit \
   amcwong/bcb420-custom-image:winter2024
 ```
 
-6. 
+6. I opened up http://localhost:8787/ on Firefox and signed in with the following information:
+username: rstudio
+password: changeit
+
+7. In RStudio, I clicked on File > New File > R Notebook.
+Saved the notebook in the mounted projects directory.
+I named it this way:
+---
+title: "Basic Analysis"
+output: html_notebook
+---
+
+8. Executed code
 
 **Results**  
 - <Summarize key findings.>  
 - <Attach or link images, code snippets, or files as necessary.>  
+
+
+<img width="491" alt="image" src="https://github.com/user-attachments/assets/f3fded9c-18c2-43af-9967-54bb50e67b59" />
+<img width="570" alt="image" src="https://github.com/user-attachments/assets/74f2361f-7b98-4140-ba7f-a51a4b4359f0" />
+
 
 Run after step 4: docker images
 REPOSITORY                    TAG          IMAGE ID       CREATED          SIZE
