@@ -57,7 +57,7 @@ amazonlinux                   <none>       7318682d804c   5 months ago     196MB
 It is concerning that new image is smaller...
 
 Run after step 5. RStudio compiles. However, The Docker image amcwong/bcb420-custom-image:winter2024 and the one it is built off of is built for the AMD64 architecture (linux/amd64) likely for Intel and AMD processors and not the apple M1 ones.
-'''
+```
 andrewwong@Andrews-MacBook-Pro-8 homework-assignment-journal-entry % docker run -e PASSWORD=changeit \
   -v "$(pwd)":/home/rstudio/projects \
   -p 8787:8787 \
@@ -79,7 +79,7 @@ skipping /var/run/s6/container_environment/RSTUDIO_VERSION
 [cont-init.d] done.
 [services.d] starting services
 [services.d] done.
-'''
+```
 
 
 **Cross-References**  
