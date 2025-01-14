@@ -5,7 +5,7 @@ Setting up account and completing Docker assignment.
 - 2 hours
 
 **Actual Duration**  
-- **Work Time**: 3 hours.
+- **Work Time**: 5 hours.
 
 **Procedure**  
 
