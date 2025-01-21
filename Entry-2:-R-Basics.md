@@ -50,5 +50,9 @@ maps the directory ${PWD} to the directory /home/rstudio/projects on the contain
 - ```2 ^ n``` for exponents (not **)
 - ```%%``` for modulo (not %)
 -```%/%``` for integer division (not //)
+- ```&``` for and
+- ```|``` for or
+- ```!``` for not
+
 
 ### Completed Tasks: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
