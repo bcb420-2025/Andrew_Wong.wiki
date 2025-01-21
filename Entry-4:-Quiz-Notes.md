@@ -33,7 +33,8 @@ myIDs <- data.frame(
   ctrl  = c(19.489,7.776,9.221,21.686,9.585,18.151,3.251,12.786,28.885,11.026),
   stim  = c(6.841,2.164,61.569,27.792,96.769,0.001,18.772,2069.059,1989.718,168.802),
   stringsAsFactors = FALSE
-)```
+)
+```
 
 ### Common Data Frame Operations
 Operation | Code Example | Description
