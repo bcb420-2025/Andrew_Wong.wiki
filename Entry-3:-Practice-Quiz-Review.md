@@ -1,7 +1,7 @@
 Goal: Answer all the questions in the practice quiz.
 
-Estimated time: 1 hour
-Actual time: 1 hour
+- Estimate: 1 hour
+- Actual: 45 minutes
 
 ### Question 2
 **Prompt:** Write an R expression that returns all gene names from `myIDs` for which both UniProt ID and RefSeq ID are available.
