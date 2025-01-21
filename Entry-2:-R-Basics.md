@@ -4,7 +4,7 @@
 # Actual Time
 N/A
 
-## Chapter 2 Installing R and RStudio
+## Chapter 2 and 3
 
 ### Docker
 Definitions:
@@ -31,4 +31,24 @@ the statement:
 ```-v ${PWD}:/home/rstudio/projects```
 maps the directory ${PWD} to the directory /home/rstudio/projects on the container. Anything saved in /home/rstudio/projects will actually be saved in ${PWD}.
 
-### Task 1, 2, 3, 4, 5
+### Package Management
+- library(): displays all installed packages
+- library(help="package_name")
+- install.packages("package_name")
+- search(): notes loaded packages
+- ls("package:package_name"): notes all functions in package_name
+
+### Important commands
+- getwd() notes current wd
+- Set the current working directory with setwd('Path/To/Your/Folder')
+- list.files("named_dir") produce a character vector of the names of files or directories in the named directory.
+- ls notes objects in dir
+- rm to remove item
+
+## Chapter 4, 5, 6
+### Syntax
+- ```2 ^ n``` for exponents (not **)
+- ```%%``` for modulo (not %)
+-```%/%``` for integer division (not //)
+
+### Completed Tasks: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
