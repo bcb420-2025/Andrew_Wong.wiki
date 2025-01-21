@@ -35,3 +35,19 @@ myIDs <- data.frame(
   stringsAsFactors = FALSE
 )
 
+<h3>Common Data Frame Operations</h3>
+Operation | Code Example | Description
+-- | -- | --
+View structure | str(myIDs) | Displays structure and data types of a data frame.
+View summary statistics | summary(myIDs) | Summarizes numerical and categorical variables.
+Select a column | myIDs$ctrl | Extracts the ctrl column.
+Select a row | myIDs[1, ] | Extracts the first row.
+Select multiple columns | myIDs[, c("name", "stim")] | Selects specific columns.
+Filter rows based on a condition | subset(myIDs, stim > 1000) | Filters rows where stim > 1000.
+Add a new column | myIDs$ratio <- myIDs$stim / myIDs$ctrl | Creates a new column ratio.
+Sort by a column | myIDs[order(myIDs$stim, decreasing = TRUE), ] | Sorts by stim in descending order.
+Remove rows with NA values | na.omit(myIDs) | Removes rows with missing values.
+Bind new rows | rbind(myIDs, new_row) | Adds a new row to the data frame.
+Bind new columns | cbind(myIDs, new_col) | Adds a new column to the data frame.
+
+
