@@ -4,6 +4,15 @@
 - (Homo sapiens[Organism]) AND (RNA-seq[Title] OR bulk RNA-seq[Title]) AND (brain[Title] OR neurological[Title] OR Alzheimer[Title] OR Parkinson[Title] OR epilepsy[Title]) 
 - 
 
+## Candidates
+https://www.ncbi.nlm.nih.gov/bioproject/1062803
+- Feedback: complicated design and lots different conditions and time points. If you can sort through it all there should be data here to use but might be challenging.
+
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE215924 
+- https://pubmed.ncbi.nlm.nih.gov/39604213/
+Found paper through googling. Includes H Lee and Y Lee as primary authors, accords with geo query.
+
+Crohn's disease data, super interesting!
 
 # Lecture 3: Finding a Suitable Dataset
 
