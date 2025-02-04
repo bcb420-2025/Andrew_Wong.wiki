@@ -1,3 +1,8 @@
+# Searching on GEO DataSets
+## Search Queries
+- (Homo sapiens[Organism]) AND (RNA-seq[Title] OR bulk RNA-seq[Title]) AND (cancer[Title] OR tumor[Title]) 
+- (Homo sapiens[Organism]) AND (RNA-seq[Title] OR bulk RNA-seq[Title]) AND (brain[Title] OR neurological[Title] OR Alzheimer[Title] OR Parkinson[Title] OR epilepsy[Title]) 
+- 
 
 
 # Lecture 3: Finding a Suitable Dataset
