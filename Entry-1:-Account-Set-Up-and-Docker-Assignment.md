@@ -43,7 +43,7 @@ Saved the notebook in the mounted projects directory.
 
 Note: To run the base image we use this command below.
 ```
-docker run --rm -it \
+docker run -e PASSWORD=changeit \
     -v "$(pwd)":/home/rstudio/projects \
     -p 8787:8787 \
     risserlin/bcb420-base-image
