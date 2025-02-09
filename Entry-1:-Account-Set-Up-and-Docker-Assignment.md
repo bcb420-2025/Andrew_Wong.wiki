@@ -41,8 +41,16 @@ Saved the notebook in the mounted projects directory.
 
 10. Pushed notebook to GitHub.
 
+Note: To run the base image we use this command below.
+```
+docker run --rm -it \
+    -v /path/to/your/local/folder:/home/rstudio/projects \
+    -p 8787:8787 \
+    risserlin/bcb420-base-image
+```
+
 **Results**  
-- <Summarize key findings.>  
+- <Summarizing key findings.>  
 - <Attach or link images, code snippets, or files as necessary.>  
 
 
