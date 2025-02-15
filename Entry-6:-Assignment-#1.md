@@ -2,9 +2,8 @@
 Completing Assignment 1.
 
 **Estimated Duration**  
-- 5 hours
+- 20 hours
 
 **Actual Duration**  
-- **Work Time**: 
+- **Work Time**: 3 hours
 
-**Procedure**  
