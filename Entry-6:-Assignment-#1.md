@@ -8,6 +8,8 @@ Completing Assignment 1.
 - **Work Time**: 30 hours
 
 **Procedure**
+
+# Dataset Decision
 Deciding on a dataset is in the previous entry, entry 5. I initially chose the dataset GSE215924 thinking that the proposed pipeline for A1 would be functional despite not having raw count data. In the end, I had to switch my dataset to GSE233900.
 
 Here is the introduction and a graphic from the original dataset. More can be found in the first commit of my A1 noted initial submission.
@@ -26,4 +28,34 @@ RNA-seq was performed on macroscopically uninflamed ileal tissue resected from t
 
 <img width="758" alt="image" src="https://github.com/user-attachments/assets/ed70a3c5-e267-4092-b208-95f5992ba3fa" />
 
+# GSE233900 Analysis Ovewview and Pipeline Association
+
+## Data Preprocessing  
+
+- **Data Download:** Used `GEOquery` to retrieve metadata and expression counts.  
+- **Quality Assessment:** Plotted library size distributions, density plots, and boxplots to check for technical artifacts.  
+- **Filtering:** Removed lowly expressed genes (genes with <1 CPM in ≥4 samples) to reduce noise, reducing gene count from 39,376 → 19,118.  
+- **Normalization:** Applied TMM normalization using `edgeR` to correct for sequencing depth differences.  
+- **Sample Clustering:** Generated MDS plots showing clear separation between CD and control groups, supporting downstream differential expression analysis.  
+
+## Mapping to HUGO Gene Symbols  
+
+- Used `biomaRt` to convert Entrez Gene IDs to HUGO symbols.  
+- Removed 2,363 genes that could not be mapped to HUGO symbols.  
+- Handled 95 duplicate genes by summing expression counts across transcript variants, resulting in 16,408 unique genes.  
+
+## Connection to the Bioinformatics Pipeline  
+
+1. **Extract Gene List from Omics Experiment**  
+   - Retrieved raw RNA-seq counts, performed quality control, and normalized expression values.  
+
+2. **Perform Pathway Enrichment Analysis** (Next Step)  
+   - The HUGO-mapped, normalized dataset is now ready for pathway analysis (e.g., GO, KEGG, Reactome) to identify key biological pathways in CD.  
+3. **Visualize**  
+   - Generated boxplots, density plots, MDS plots, and BCV plots to confirm data quality and sample clustering.  
+
+4. **Interpret**  
+   - The distinct clustering of CD vs. control samples in MDS plots suggests that diet and microbiome-linked pathways may be differentially regulated in CD. 
+
+Note that steps 3 and 4 are extensions to later assignments, I presume step 2 is the gateway to assignment 2.
 
