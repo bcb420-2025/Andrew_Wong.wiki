@@ -4,7 +4,7 @@
 ### Overall
 For RNA-seq: Use edgeR or similar (DESeq2)—methods specifically designed around negative binomial models.
 For Microarray: Limma remains the gold standard.
-Heatmap Visualization: The professor strongly recommends ComplexHeatmap for its power and flexibility.
+Heatmap Visualization: Recommends ComplexHeatmap for flexibility.
 Annotation:
     Stay up-to-date—outdated references risk omitting key biology.
     Leverage GMT files to easily load custom gene sets.
