@@ -5,7 +5,7 @@ Completing Assignment 2.
 - 20 hours
 
 **Actual Duration**  
-- **Work Time**: 17 hours (closer to 22 hours including reading papers).
+- **Work Time**: ~20 hours (including untracked time)
 
 Project Time Tracker
 <img width="1494" alt="image" src="https://github.com/user-attachments/assets/f9088fab-676b-4d07-8261-b6ad0172e147" />
