@@ -12,8 +12,11 @@ Project Time Tracker
 
 **Procedure**
 
+#Additional Work
+<img width="1102" alt="image" src="https://github.com/user-attachments/assets/2b0f1998-39f4-4671-955e-68c87e50467d" />
+I checked that the output of the web based version of gprofiler was consistent with the R package output. 
 
-## Lecture 7 Notes
+# Lecture 7 Notes
 
 ### Overall
 For RNA-seq: Use edgeR or similar (DESeq2)—methods specifically designed around negative binomial models.
