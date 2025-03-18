@@ -1,5 +1,5 @@
 **Objective**  
-Completing Assignment 1.
+Completing Assignment 2.
 
 **Estimated Duration**  
 - 20 hours
