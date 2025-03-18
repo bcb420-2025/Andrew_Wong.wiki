@@ -1,7 +1,21 @@
+**Objective**  
+Completing Assignment 1.
+
+**Estimated Duration**  
+- 20 hours
+
+**Actual Duration**  
+- **Work Time**: 16 hours
+
+
+
 
 <img width="1494" alt="image" src="https://github.com/user-attachments/assets/f9088fab-676b-4d07-8261-b6ad0172e147" />
 
+**Procedure**
 
+
+#Misc Information
 
 ## Lecture 7 Notes
 
