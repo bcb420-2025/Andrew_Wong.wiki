@@ -1,4 +1,8 @@
 
+<img width="1494" alt="image" src="https://github.com/user-attachments/assets/f9088fab-676b-4d07-8261-b6ad0172e147" />
+
+
+
 ## Lecture 7 Notes
 
 ### Overall
