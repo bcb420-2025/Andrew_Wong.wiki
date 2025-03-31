@@ -42,7 +42,9 @@ The advanced analysis in Assignment 3 reinforces the role of immune dysregulatio
 
 # Additional Work
 <img width="1102" alt="Additional Analysis" src="https://github.com/user-attachments/assets/sample_image_assignment3_additional.png" />
-I cross-validated the network clusters with current literature and refined the dark matter gene list to prioritize candidates for follow-up studies.
+I cross-validated the network clusters with current literature and refined the dark matter gene list to prioritize candidates for follow-up work.
+
+Additionally, I spent a good amount of time trying to trouble shoot Cytoscape which seemed to be having issues with deletion.
 
 # Lecture 8 Notes
 
