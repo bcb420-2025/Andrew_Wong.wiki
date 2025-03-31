@@ -7,9 +7,6 @@ Deepen the transcriptomic analysis by integrating functional enrichment and netw
 **Actual Duration**  
 - Work Time: ~22 hours (including data troubleshooting and network refinement)
 
-Project Time Tracker  
-<img width="1494" alt="Project Time Tracker" src="https://github.com/user-attachments/assets/sample_image_assignment3.png" />
-
 # Project Summary
 
 ## Dataset and Preprocessing Overview
